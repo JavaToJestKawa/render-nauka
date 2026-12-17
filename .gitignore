@@ -1,0 +1,14 @@
+# Środowisko Pythona
+.venv/
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+
+# Sekrety
+.env
+.streamlit/secrets.toml
+
+# Paczki wdrożeniowe
+*.zip
